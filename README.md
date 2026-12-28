@@ -1,3 +1,6 @@
+> **Unmaintained.** These plugins need MongoDB's HTTP interface, which was removed in MongoDB 3.6, and Python 2.
+> For newer versions, see the pymongo-based plugins in [munin-monitoring/contrib](https://github.com/munin-monitoring/contrib/tree/master/plugins/mongodb).
+
 
 Munin Plugins for MongoDB
 ============
